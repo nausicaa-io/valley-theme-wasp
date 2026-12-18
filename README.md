@@ -1,6 +1,6 @@
 # Wasp
 
-Bold yellow and black: angular tabs, decisive borders, geometric stripes, and unmistakable selection in Light and Dark.
+Golden yellow on charcoal, and the same gold on cream paper: gold pane rules, square corners, a full honeycomb icon set, stepped gold headings, sage links and code, and solid gold selection in Light and Dark.
 
 ## Installation
 
@@ -8,6 +8,8 @@ Install this repository through Valley's Themes settings, or download the ZIP fr
 
 ## Package
 
-`manifest.json` defines the theme identity. `theme.css` provides its appearance. `SHOWCASE.md` contains the Community previews.
+`manifest.json` defines the theme identity. `config.json` declares the bundled fonts and the icon set in `assets/icons/` (every system icon, drawn for this theme). `theme.css` provides its appearance. `SHOWCASE.md` contains the Community previews.
+
+Fonts: Inter and JetBrains Mono, both under the SIL Open Font License 1.1; the licence texts are in `assets/fonts/`.
 
 Licensed under MIT by nausicaa.
