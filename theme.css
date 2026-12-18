@@ -110,7 +110,7 @@
   --markdown-font: var(--body-font);
   --markdown-heading-font: var(--body-font);
   --markdown-mono-font: var(--mono-font);
-  --markdown-size: calc(var(--text-font-size) + 1px);
+  --markdown-size: calc(var(--text-font-size) * .875);
   --markdown-line-height: 1.65;
   --markdown-code-line-height: 1.55;
   --markdown-mono-size: calc(var(--markdown-size) * 0.9);
