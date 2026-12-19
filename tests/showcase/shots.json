@@ -1,0 +1,75 @@
+{
+  "realm": "preview",
+  "viewport": {
+    "width": 1600,
+    "height": 1000,
+    "deviceScaleFactor": 1
+  },
+  "themes": [
+    "dark",
+    "light"
+  ],
+  "shots": [
+    {
+      "name": "note",
+      "alt": "A beekeeping field note in reading view with headings, a checklist, a table, a tip and a code block, beside the file tree.",
+      "steps": [
+        "key:Escape",
+        "eval:(async()=>{await window.valley.writeSettingsDomain('design',{theme:'wasp'});await new Promise(r=>setTimeout(r,1500));return getComputedStyle(document.documentElement).getPropertyValue('--interactive-accent')||'applied'})()",
+        "cmd:file:open|{\"path\":\"Theme notes/Hive field notes.md\"}",
+        "wait:1200",
+        "eval:(async()=>{const want='Reading';const b=[...document.querySelectorAll('button')].find(b=>/^(Reading|Live Preview|Source)/.test(b.textContent.trim()));if(!b)return 'none';if(b.textContent.trim().startsWith(want))return 'ok';b.click();await new Promise(r=>setTimeout(r,500));const it=[...document.querySelectorAll('[role=menuitem],[role=menuitemradio],[role=menuitemcheckbox],button,li,div')].filter(e=>e.offsetParent&&e.textContent.trim()===want).pop();if(!it)return 'no item';it.click();await new Promise(r=>setTimeout(r,700));return [...document.querySelectorAll('button')].find(b=>/^(Reading|Live Preview|Source)/.test(b.textContent.trim()))?.textContent.trim()})()",
+        "eval:(()=>{const tb=[...document.querySelectorAll('.tab-bar')].find(e=>e.offsetParent);if(tb&&tb.getBoundingClientRect().x<=60){document.querySelector('button[aria-label=\"Toggle sidebar\"]').click();return 'opened'}return 'open'})()",
+        "wait:900",
+        "close:left",
+        "eval:(async()=>{for(let i=0;i<4;i++){document.querySelectorAll('.md-body,.cm-scroller').forEach(e=>e.scrollTop=0);await new Promise(r=>setTimeout(r,300))}return 1})()",
+        "wait:900"
+      ]
+    },
+    {
+      "name": "editing",
+      "alt": "The same beekeeping note in editing mode, showing its checklist, table and code block in a monospace font.",
+      "steps": [
+        "key:Escape",
+        "eval:(async()=>{await window.valley.writeSettingsDomain('design',{theme:'wasp'});await new Promise(r=>setTimeout(r,1500));return getComputedStyle(document.documentElement).getPropertyValue('--interactive-accent')||'applied'})()",
+        "cmd:file:open|{\"path\":\"Theme notes/Hive field notes.md\"}",
+        "wait:1200",
+        "eval:(async()=>{const want='Live Preview';const b=[...document.querySelectorAll('button')].find(b=>/^(Reading|Live Preview|Source)/.test(b.textContent.trim()));if(!b)return 'none';if(b.textContent.trim().startsWith(want))return 'ok';b.click();await new Promise(r=>setTimeout(r,500));const it=[...document.querySelectorAll('[role=menuitem],[role=menuitemradio],[role=menuitemcheckbox],button,li,div')].filter(e=>e.offsetParent&&e.textContent.trim()===want).pop();if(!it)return 'no item';it.click();await new Promise(r=>setTimeout(r,700));return [...document.querySelectorAll('button')].find(b=>/^(Reading|Live Preview|Source)/.test(b.textContent.trim()))?.textContent.trim()})()",
+        "eval:(()=>{const tb=[...document.querySelectorAll('.tab-bar')].find(e=>e.offsetParent);if(tb&&tb.getBoundingClientRect().x<=60){document.querySelector('button[aria-label=\"Toggle sidebar\"]').click();return 'opened'}return 'open'})()",
+        "wait:900",
+        "close:left",
+        "eval:(async()=>{for(let i=0;i<4;i++){document.querySelectorAll('.md-body,.cm-scroller').forEach(e=>e.scrollTop=0);await new Promise(r=>setTimeout(r,300))}return 1})()",
+        "wait:900"
+      ]
+    },
+    {
+      "name": "calendar",
+      "alt": "A week of studio events in Calendar's hour grid, with the sidebars open.",
+      "steps": [
+        "key:Escape",
+        "eval:(async()=>{await window.valley.writeSettingsDomain('design',{theme:'wasp'});await new Promise(r=>setTimeout(r,1500));return getComputedStyle(document.documentElement).getPropertyValue('--interactive-accent')||'applied'})()",
+        "open:calendar",
+        "close:",
+        "click:calendar|[role=tab]|Week",
+        "click:calendar|button|Today",
+        "click:calendar|[role=tab]|Week",
+        "blur:calendar"
+      ]
+    },
+    {
+      "name": "settings",
+      "alt": "The Themes page in Settings with this theme selected and its preview shown.",
+      "steps": [
+        "key:Escape",
+        "eval:(async()=>{await window.valley.writeSettingsDomain('design',{theme:'wasp'});await new Promise(r=>setTimeout(r,1500));return getComputedStyle(document.documentElement).getPropertyValue('--interactive-accent')||'applied'})()",
+        "cmd:file:open|{\"path\":\"Theme notes/Hive field notes.md\"}",
+        "wait:1200",
+        "eval:(async()=>{const want='Reading';const b=[...document.querySelectorAll('button')].find(b=>/^(Reading|Live Preview|Source)/.test(b.textContent.trim()));if(!b)return 'none';if(b.textContent.trim().startsWith(want))return 'ok';b.click();await new Promise(r=>setTimeout(r,500));const it=[...document.querySelectorAll('[role=menuitem],[role=menuitemradio],[role=menuitemcheckbox],button,li,div')].filter(e=>e.offsetParent&&e.textContent.trim()===want).pop();if(!it)return 'no item';it.click();await new Promise(r=>setTimeout(r,700));return [...document.querySelectorAll('button')].find(b=>/^(Reading|Live Preview|Source)/.test(b.textContent.trim()))?.textContent.trim()})()",
+        "cmd:settings:open|{\"pageId\":\"themes\"}",
+        "wait:2500",
+        "eval:(async()=>{for(let i=0;i<20;i++){const t=[...document.querySelectorAll('.theme-card-name')].find(e=>e.offsetParent&&e.textContent.trim()==='Wasp');if(t){t.scrollIntoView({block:'center'});return t.parentElement.textContent.includes('Active')?'active':'not active'}await new Promise(r=>setTimeout(r,500))}return 'no card'})()",
+        "wait:2500"
+      ]
+    }
+  ]
+}
