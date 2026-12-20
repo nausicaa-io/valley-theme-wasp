@@ -16,7 +16,7 @@ Switch to editing and the same note turns to JetBrains Mono, with Markdown and c
 
 ## Plugins in gold and charcoal
 
-![A week of studio events in Calendar's hour grid, with the sidebars open.](gallery/dark/calendar.png)
+![A week of apiary work in Calendar's hour grid, with the sidebars open.](gallery/dark/calendar.png)
 
 Calendar and every other plugin page take the same surfaces, the 1px gold rules between panes, square controls and Inter. The gold rule under the tab strip runs on under the right sidebar's icon bar, so the line crosses the whole window.
 

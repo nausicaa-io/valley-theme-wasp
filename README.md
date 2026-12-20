@@ -41,7 +41,7 @@ Switch to editing and the same note turns to JetBrains Mono, with Markdown and c
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="gallery/dark/calendar.png">
-  <img src="gallery/light/calendar.png" alt="A week of studio events in Calendar's hour grid, with the sidebars open.">
+  <img src="gallery/light/calendar.png" alt="A week of apiary work in Calendar's hour grid, with the sidebars open.">
 </picture>
 
 Calendar and every other plugin page take the same surfaces, the 1px gold rules between panes, square controls and Inter. The gold rule under the tab strip runs on under the right sidebar's icon bar, so the line crosses the whole window.
