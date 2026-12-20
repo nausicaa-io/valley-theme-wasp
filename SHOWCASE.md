@@ -1,5 +1,7 @@
 # Wasp
 
+## Warm, crisp gold
+
 Write and read in warm, crisp gold: golden yellow on charcoal or cream paper, square corners, gold pane rules, monospace drafting and honeycomb icons.
 
 ![A beekeeping field note in reading view with headings, a checklist, a table, a tip and a code block, beside the file tree.](gallery/dark/note.png)
@@ -20,7 +22,7 @@ Calendar and every other plugin page take the same surfaces, the 1px gold rules 
 
 ## Charcoal at night, cream by day
 
-![The Themes page in Settings with this theme selected and its preview shown.](gallery/dark/settings.png)
+![The same note in Dark and Light, split diagonally: Dark on the left, Light on the right.](gallery/dark/modes.png)
 
 Dark sets cream text and bright gold on charcoal. Light keeps the same gold for fills such as buttons, switches and the selected Settings row, and turns it into a deep golden brown wherever the accent is text. The theme follows Valley's Light and Dark appearance, which you switch in the status bar.
 

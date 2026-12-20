@@ -49,8 +49,8 @@ Calendar and every other plugin page take the same surfaces, the 1px gold rules 
 ## Charcoal at night, cream by day
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="gallery/dark/settings.png">
-  <img src="gallery/light/settings.png" alt="The Themes page in Settings with this theme selected and its preview shown.">
+  <source media="(prefers-color-scheme: dark)" srcset="gallery/dark/modes.png">
+  <img src="gallery/light/modes.png" alt="The same note in Dark and Light, split diagonally: Dark on the left, Light on the right.">
 </picture>
 
 Dark sets cream text and bright gold on charcoal. Light keeps the same gold for fills such as buttons, switches and the selected Settings row, and turns it into a deep golden brown wherever the accent is text. The theme follows Valley's Light and Dark appearance, which you switch in the status bar.
